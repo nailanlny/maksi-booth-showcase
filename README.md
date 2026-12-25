@@ -14,7 +14,7 @@ Nothing to install and no account. It works in the browser on a laptop or a phon
 2. **Choose how many photos:** a strip of four, a square, a short strip of three, or an ID card.
 3. **Take the photos.** The countdown gives everyone time to pose. Someone blinked? Retake that one.
 4. **Make it yours.** Change the frame, the filter, the order of the photos and the note, even after they are taken.
-5. **Take it home** as a strip, a story, a post or a video. A small preview shows what you get. Download it, or share it straight to a story or a chat.
+5. **Take it home** as a print (PNG or JPG), a story, a post or a video. A small preview shows what you get. Download it, or share it straight to a story or a chat.
 
 ## What you can do
 
