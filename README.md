@@ -14,7 +14,7 @@ Nothing to install and no account. It works in the browser on a laptop or a phon
 2. **Choose how many photos:** a strip of four, a square, a short strip of three, or an ID card.
 3. **Take the photos.** The countdown gives everyone time to pose. Someone blinked? Retake that one.
 4. **Make it yours.** Change the frame, the filter, the order of the photos and the note, even after they are taken.
-5. **Take it home** as PNG, JPG or a GIF slideshow, or share it straight to a story or a chat.
+5. **Take it home** as a strip, a story, a post or a video. A small preview shows what you get. Download it, or share it straight to a story or a chat.
 
 ## What you can do
 
@@ -26,8 +26,8 @@ Nothing to install and no account. It works in the browser on a laptop or a phon
 | **Retakes** | Countdown of 3, 5 or 10 seconds, and a second chance for every photo |
 | **Order** | Drag photos to swap their places |
 | **Notes** | Write something on the strip |
-| **GIF** | All your photos in one slideshow |
-| **Share** | A picture or a video of up to 15 seconds, sized for stories and posts, with a themed, plain or blurred background |
+| **Video** | All your photos in one slideshow, as an MP4 of up to 15 seconds or a GIF |
+| **Share** | Sized for stories and posts, with a themed, plain or blurred background |
 | **Light and dark** | Day or night at the desk. Follows your device, or choose one yourself |
 
 ## Screens
