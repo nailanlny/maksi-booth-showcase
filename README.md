@@ -27,7 +27,7 @@ Nothing to install and no account. It works in the browser on a laptop or a phon
 | **Order** | Drag photos to swap their places |
 | **Notes** | Write something on the strip |
 | **GIF** | All your photos in one slideshow |
-| **Share** | A picture or a video of up to 15 seconds, sized for stories and posts, with a blurred, plain or themed background |
+| **Share** | A picture or a video of up to 15 seconds, sized for stories and posts, with a themed, plain or blurred background |
 | **Light and dark** | Day or night at the desk. Follows your device, or choose one yourself |
 
 ## Screens
