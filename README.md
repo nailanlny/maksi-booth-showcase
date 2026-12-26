@@ -13,7 +13,7 @@ Nothing to install and no account. It works in the browser on a laptop or a phon
 1. **Open the booth** and turn on the camera. No camera? Upload photos instead.
 2. **Choose how many photos:** a strip of four, a square, a short strip of three, or an ID card.
 3. **Take the photos.** The countdown gives everyone time to pose. Someone blinked? Retake that one.
-4. **Make it yours.** Change the frame, the filter, the order of the photos and the note, even after they are taken.
+4. **Make it yours.** Pick another frame and write a note next to the print. Tap **Edit** to change the filter, sort the photos or retake one.
 5. **Take it home** as a print (PNG or JPG), a story, a post or a video. A small preview shows what you get. Download it, or share it straight to a story or a chat.
 
 ## What you can do
@@ -24,7 +24,7 @@ Nothing to install and no account. It works in the browser on a laptop or a phon
 | **14 themes** | Plain paper, film, a lunch receipt, a spreadsheet, a terminal on Deploy Friday, and more |
 | **9 filters** | Film looks and funny faces, live on the camera |
 | **Retakes** | Countdown of 3, 5 or 10 seconds, and a second chance for every photo |
-| **Order** | Drag photos to swap their places |
+| **Sorting** | Drag photos to swap their places |
 | **Notes** | Write something on the strip |
 | **Video** | All your photos in one slideshow, as an MP4 of up to 15 seconds or a GIF |
 | **Share** | Sized for stories and posts, with a themed, plain or blurred background |
@@ -34,11 +34,11 @@ Nothing to install and no account. It works in the browser on a laptop or a phon
 
 | Desk | Booth |
 |---|---|
-| ![The desk with a laptop and objects to click](images/desk.png) | ![Camera view with formats, preview and note](images/booth.png) |
+| ![The desk with a laptop and objects to click](images/desk.png) | ![Camera view with formats, preview, theme and timer](images/booth.png) |
 
 | Print | Phone |
 |---|---|
-| ![The printed strip with frames, filters and downloads](images/print.png) | ![The booth and the print on a phone](images/phone.png) |
+| ![The printed strip with frames, a note and downloads](images/print.png) | ![The desk, the photos with filter and sorting, and the print on a phone](images/phone.png) |
 
 | After hours |
 |---|
