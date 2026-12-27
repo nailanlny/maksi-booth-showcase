@@ -85,6 +85,12 @@ The desk dresses up too, for about a week around each event.
 
 Photos are made in your own browser and never uploaded. They only leave your device when you share them yourself. Close the tab and they are gone. Visits are counted without cookies, and photos and notes are never part of that. Read more under [Privacy and copyright](https://maksi-booth.vercel.app/#privacy).
 
+## Why it exists
+
+It started with coworkers taking photos together at the office. That was so much fun that it became a booth.
+
+Have an idea to make it better? [Share it here](https://github.com/nailanlny/maksi-booth-showcase/issues).
+
 ## Meet the team
 
 Memo the dog, Floppy the cat, Buffer the turtle and Patch the duck work here. They are original characters.
