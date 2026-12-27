@@ -18,6 +18,13 @@ Nothing to install and no account. It works in the browser on a laptop or a phon
 4. **Make it yours.** Pick another frame and write a note next to the print. Tap **Edit** to change the filter, sort the photos or retake one.
 5. **Take it home** as a print (PNG or JPG), a story, a post or a video. A small preview shows what you get. Download it, or share it straight to a story or a chat.
 
+### Keep it on your phone
+
+- **iPhone:** tap Share, then **Add to Home Screen**.
+- **Android:** open the browser menu, then **Install** or **Add to home screen**.
+
+It opens like an app, with its own icon. It still needs a connection.
+
 ## What you can do
 
 | | |
@@ -76,7 +83,7 @@ The desk dresses up too, for about a week around each event.
 
 ## Your photos
 
-Photos are made in your own browser and never uploaded. They only leave your device when you share them yourself. Close the tab and they are gone. Visits are counted without cookies, and photos and notes are never part of that.
+Photos are made in your own browser and never uploaded. They only leave your device when you share them yourself. Close the tab and they are gone. Visits are counted without cookies, and photos and notes are never part of that. Read more under [Privacy and copyright](https://maksi-booth.vercel.app/#privacy).
 
 ## Meet the team
 
