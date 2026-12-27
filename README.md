@@ -6,6 +6,8 @@ A free photobooth at a work desk, made for lunch breaks with coworkers. *Maksi* 
 
 Nothing to install and no account. It works in the browser on a laptop or a phone.
 
+**Bahasa Indonesia:** photobooth online gratis dari Indonesia. Foto strip bareng teman langsung di browser, tanpa aplikasi dan tanpa akun. Ada frame khusus Ramadan, Lebaran, 17 Agustus, Imlek, Natal dan Tahun Baru.
+
 ![The desk, the booth and the printed strip](images/demo.gif)
 
 ## How to use it
@@ -22,6 +24,7 @@ Nothing to install and no account. It works in the browser on a laptop or a phon
 |---|---|
 | **4 formats** | Strip, square, short strip, and an ID card with your name and a made-up lunch title |
 | **14 themes** | Plain paper, film, a lunch receipt, a spreadsheet, a terminal on Deploy Friday, and more |
+| **Event frames** | 25 extra frames for eight events, from New Year to Christmas. They come and go with the calendar |
 | **9 filters** | Film looks and funny faces, live on the camera |
 | **Retakes** | Countdown of 3, 5 or 10 seconds, and a second chance for every photo |
 | **Sorting** | Drag photos to swap their places |
@@ -47,6 +50,16 @@ Nothing to install and no account. It works in the browser on a laptop or a phon
 ### Themes
 
 ![All 14 themes on the classic strip](images/themes.png)
+
+### Events
+
+New Year, Lunar New Year, Valentine, Ramadan, Lebaran, 17 August, Halloween and Christmas each bring at least three frames of their own. Most tell a small story from the first photo to the last: the sun sets and the new moon comes up, a flag is raised, a snowman gets built, or fried snacks join in one by one.
+
+![One frame for each of the eight events](images/events.png)
+
+The desk dresses up too, for about a week around each event.
+
+![The desk at New Year, with party hats and bunting](images/events-desk.png)
 
 ## Your photos
 
